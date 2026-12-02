@@ -30,7 +30,7 @@
 | 原始目录 | `JS/11FixedPageLayout` |
 | 早期聚合仓库 | [`JS-Demo`](https://github.com/YuZhangWang/JS-Demo) |
 | 独立仓库 | [`WebFixedPageLayout`](https://github.com/YuZhangWang/WebFixedPageLayout) |
-| 配套博客 | [Fixed Page Layout](https://yuzhang.wang/project-web-fixed-page-layout/) |
+| 配套博客 | [Fixed Page Layout](https://yuzhang.wang/316-web-fixed-page-layout/) |
 
 ## 目录结构
 
@@ -142,7 +142,7 @@ py -3 -m http.server 8000
 
 ## 相关文章
 
-- 博客文章：[Fixed Page Layout](https://yuzhang.wang/project-web-fixed-page-layout/)
+- 博客文章：[Fixed Page Layout](https://yuzhang.wang/316-web-fixed-page-layout/)
 - GitHub 仓库：[WebFixedPageLayout](https://github.com/YuZhangWang/WebFixedPageLayout)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
